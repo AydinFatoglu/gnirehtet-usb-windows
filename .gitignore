@@ -1,0 +1,11 @@
+.venv/
+build/
+dist/
+diagnostics/
+*.spec
+config.json
+standalone_config.json
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log

@@ -1,0 +1,18 @@
+{
+  "device_serial": "CHANGE_ME",
+  "relay_port": 31416,
+  "check_interval_seconds": 5,
+  "log_retention_days": 7,
+  "log_max_bytes": 10485760,
+  "command_timeout_seconds": 15,
+  "client_reconnect_grace_seconds": 10,
+  "recovery_retry_seconds": 15,
+  "heartbeat_loops": 12,
+  "gnirehtet_path": "C:\\Program Files\\Gnirehtet\\gnirehtet.exe",
+  "adb_path": "C:\\Program Files\\Gnirehtet\\adb.exe",
+  "apk_path": "C:\\Program Files\\Gnirehtet\\gnirehtet.apk",
+  "log_directory": "C:\\Program Files\\Gnirehtet\\Logs",
+  "state_path": "C:\\ProgramData\\Gnirehtet\\state.json",
+  "adb_vendor_keys": "C:\\ProgramData\\Gnirehtet\\AdbKeys\\adbkey",
+  "install_apk_if_missing": true
+}

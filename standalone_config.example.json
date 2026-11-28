@@ -1,0 +1,7 @@
+{
+  "device_serial": "CHANGE_ME",
+  "relay_port": 31416,
+  "check_interval_seconds": 5,
+  "client_reconnect_grace_seconds": 10,
+  "recovery_retry_seconds": 15
+}
